@@ -1,0 +1,48 @@
+﻿
+> note-taking-app@0.0.0 build
+> ng build
+
+[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+Application bundle generation failed. [3.470 seconds] - 2026-03-21T15:59:24.593Z
+
+node.exe : [1m[31m[31mX 
+[41;31m[[41;97mERROR[41;31m][0m [1mNG2011: 
+The component 'LucideAngularComponent' appears in 
+'imports', but is not standalone and cannot be 
+imported directly. It must be imported via an 
+NgModule.[0m [1m[35m[plugin 
+angular-compiler][0m
+At C:\Program Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([1m 
+   [31m[31mX...r-compiler][0m:String) [], Remot  
+  eException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+    
+src/app/components/dashboard/dashboard.ts:12:39:
+[37m      12 Γöé ...Module, FormsModule, 
+[32mLucideAngularComponent[37m, 
+NoteEditorComponent],
+         Γò╡                         
+[32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG2011: The component 'LucideAngularComponent' 
+appears in 'imports', but is not standalone and 
+cannot be imported directly. It must be imported 
+via an NgModule.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/components/note-editor/note-editor.ts:1
+0:39:
+[37m      10 Γöé   imports: [CommonModule, 
+FormsModule, [32mLucideAngularComponent[37m],
+         Γò╡                                       
+ [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m

@@ -1,0 +1,37 @@
+<div class="light-theme flex items-center justify-center min-h-screen p-6 relative overflow-hidden bg-theme w-full">
+  <!-- Subtle decorative elements -->
+  <div class="absolute top-n10pct right-n10pct w-40pct h-40pct bg-sky-500-20 blur-120 rounded-full"></div>
+  <div class="absolute bottom-n10pct left-n10pct w-40pct h-40pct bg-sky-400-20 blur-120 rounded-full"></div>
+
+  <div class="card w-full max-w-440 p-12 fade-in relative z-10 shadow-xl">
+    <div class="text-center mb-10">
+      <h1 class="text-4xl font-bold tracking-tighter mb-2 text-gradient px-4">synergie<span class="text-sky-500">.</span></h1>
+      <p class="text-theme-secondary text-sm font-medium opacity-80">Thought ecosystem access</p>
+    </div>
+    
+    <form (ngSubmit)="onSubmit()" class="flex flex-col gap-6 px-4">
+      <div class="flex flex-col gap-2">
+        <label class="text-11px font-bold text-label uppercase tracking-widest px-1">Identity</label>
+        <input type="text" [(ngModel)]="user.username" name="username" placeholder="Username" required class="w-full">
+      </div>
+      
+      <div class="flex flex-col gap-2">
+        <label class="text-11px font-bold text-label uppercase tracking-widest px-1">Secret</label>
+        <input type="password" [(ngModel)]="user.password" name="password" placeholder="••••••••" required class="w-full">
+      </div>
+
+      <div *ngIf="error" class="text-red-600 text-10px font-bold uppercase tracking-widest text-center py-4 bg-red-600-5 rounded-xl border border-red-600-10">
+        {{ error }}
+      </div>
+
+      <button type="submit" class="btn btn-primary w-full py-4 mt-4 rounded-xl font-bold">
+        Enter Workspace
+      </button>
+    </form>
+
+    <div class="text-center mt-10 text-11px font-medium tracking-wide">
+      <span class="text-theme-secondary opacity-70">New to synergie?</span>
+      <a routerLink="/register" class="text-sky-600 ml-2 hover:underline transition-all font-bold">Create Account</a>
+    </div>
+  </div>
+</div>

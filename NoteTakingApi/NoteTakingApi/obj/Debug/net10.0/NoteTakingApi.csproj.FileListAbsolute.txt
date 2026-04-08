@@ -1,0 +1,8 @@
+C:\Users\shubh\Downloads\newApp\NoteTakingApi\NoteTakingApi\obj\Debug\net10.0\NoteTakingApi.csproj.AssemblyReference.cache
+C:\Users\shubh\Downloads\newApp\NoteTakingApi\NoteTakingApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\shubh\Downloads\newApp\NoteTakingApi\NoteTakingApi\obj\Debug\net10.0\NoteTakingApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shubh\Downloads\newApp\NoteTakingApi\NoteTakingApi\obj\Debug\net10.0\NoteTakingApi.AssemblyInfoInputs.cache
+C:\Users\shubh\Downloads\newApp\NoteTakingApi\NoteTakingApi\obj\Debug\net10.0\NoteTakingApi.AssemblyInfo.cs
+C:\Users\shubh\Downloads\newApp\NoteTakingApi\NoteTakingApi\obj\Debug\net10.0\NoteTakingApi.csproj.CoreCompileInputs.cache
+C:\Users\shubh\Downloads\newApp\NoteTakingApi\NoteTakingApi\obj\Debug\net10.0\NoteTakingApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\shubh\Downloads\newApp\NoteTakingApi\NoteTakingApi\obj\Debug\net10.0\NoteTakingApi.MvcApplicationPartsAssemblyInfo.cache

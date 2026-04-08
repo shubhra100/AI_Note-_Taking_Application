@@ -1,0 +1,10 @@
+.active-link {
+  background: rgba(0, 242, 255, 0.08) !important;
+  color: var(--accent-color) !important;
+  border-color: rgba(0, 242, 255, 0.2) !important;
+  box-shadow: inset 0 0 20px rgba(0, 242, 255, 0.05);
+}
+
+.glass-sidebar {
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}

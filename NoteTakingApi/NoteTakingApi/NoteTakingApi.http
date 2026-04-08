@@ -1,0 +1,6 @@
+@NoteTakingApi_HostAddress = http://localhost:5182
+
+GET {{NoteTakingApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,95 @@
+<div class="home-container">
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="glass-card hero-content">
+      <div class="welcome-badge">
+        <lucide-icon [name]="StickyNote" class="icon-small"></lucide-icon>
+        <span>Evolution of Note Taking</span>
+      </div>
+      <h1>Capture Your Thoughts with <span class="gradient-text">Clarity</span></h1>
+      <p class="hero-description">
+        Experience a modern, secure, and focused space for your ideas. Our platform combines elegant design with powerful features to help you stay organized and productive.
+      </p>
+      <div class="hero-actions">
+        <a routerLink="/register" class="btn btn-primary">
+          Get Started Free
+          <lucide-icon [name]="ArrowRight" class="icon-inline"></lucide-icon>
+        </a>
+        <a routerLink="/login" class="btn btn-secondary">Sign In</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <h2 class="section-title">Available <span class="gradient-text">Now</span></h2>
+    <div class="features-grid">
+      <div class="glass-card feature-card">
+        <div class="feature-icon-wrapper purple">
+          <lucide-icon [name]="StickyNote" class="feature-icon"></lucide-icon>
+        </div>
+        <h3>Expressive Notes</h3>
+        <p>Create and edit notes with a clean, distraction-free interface. Focus on your content while we handle the rest.</p>
+      </div>
+
+      <div class="glass-card feature-card">
+        <div class="feature-icon-wrapper blue">
+          <lucide-icon [name]="Zap" class="feature-icon"></lucide-icon>
+        </div>
+        <h3>Smart Labeling</h3>
+        <p>Organize your thoughts with intuitive labels. Find exactly what you need in seconds with our powerful filtering.</p>
+      </div>
+
+      <div class="glass-card feature-card">
+        <div class="feature-icon-wrapper green">
+          <lucide-icon [name]="ShieldCheck" class="feature-icon"></lucide-icon>
+        </div>
+        <h3>JWT Security</h3>
+        <p>Your data is protected by industry-standard JWT authentication. Peace of mind comes built-in.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="glass-card about-content">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-tagline">
+            <lucide-icon [name]="Info" class="icon-small"></lucide-icon>
+            <span>About Our Platform</span>
+          </div>
+          <h2>Designed for the <span class="gradient-text">Modern Thinker</span></h2>
+          <p>
+            We believe that your digital workspace should be as clear and focused as your mind. Our website was built with the philosophy of minimalist excellence—removing the noise so your ideas can shine.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <strong>Light Aesthetic:</strong> A calming, bright interface designed for focus and clarity.
+            </li>
+            <li>
+              <strong>Glassmorphism UI:</strong> Modern, semi-transparent components that feel airy and premium.
+            </li>
+            <li>
+              <strong>Responsive Design:</strong> Access your notes seamlessly across all your devices.
+            </li>
+          </ul>
+        </div>
+        <div class="about-visual">
+          <div class="visual-placeholder">
+            <div class="floating-note note-1">💡 Inspiration</div>
+            <div class="floating-note note-2">📝 Task List</div>
+            <div class="floating-note note-3">🚀 Future Ideas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="home-footer">
+    <div class="footer-content">
+      <p>&copy; {{year}} NoteTaking Evolution. Premium Productivity.</p>
+    </div>
+  </footer>
+</div>
