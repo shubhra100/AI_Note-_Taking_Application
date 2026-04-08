@@ -41,6 +41,8 @@ Security: BCrypt for password hashing, JWT Bearer for API protection
 
 API Documentation: Swagger (OpenAPI)
 
+----------------
+
 ### 🚀 Getting Started
 
 Prerequisites
@@ -86,6 +88,8 @@ Start the development server:
 npm start
 
 Open your browser at http://localhost:4200.
+
+----------------------
 
 ### 📂 Project Structure :
 
