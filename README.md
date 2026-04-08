@@ -71,7 +71,7 @@ dotnet ef database update
 
 dotnet run
 
-The API will be available at http://localhost:5182.
+The API will be available at http://localhost:xxxx.
 
 ### Frontend Setup :
 
@@ -87,7 +87,7 @@ Start the development server:
 
 npm start
 
-Open your browser at http://localhost:4200.
+Open your browser at http://localhost:xxxx.
 
 ----------------------
 
